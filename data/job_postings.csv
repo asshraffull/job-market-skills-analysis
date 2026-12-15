@@ -1,0 +1,501 @@
+posting_id,role,level,location,salary_eur_year,skills,posted_date
+1,Office Administrator,Mid,Birkirkara,21100,Communication; Email Management; Excel; Microsoft Word,2025-08-13
+2,Data Analyst,Entry,Birkirkara,32100,Excel; Power BI; Python; SQL; Statistics,2025-02-03
+3,Digital Marketing Assistant,Entry,Birkirkara,19700,Canva; Communication; SEO; Social Media,2025-11-10
+4,Junior Web Developer,Entry,Birkirkara,26800,Git; HTML; JavaScript; Python,2025-10-16
+5,Data Analyst,Senior,Sliema,48500,Excel; Power BI; Python; Statistics,2025-08-26
+6,Sales Assistant,Mid,Sliema,20900,Communication; Customer Service; POS Systems; Teamwork,2025-10-08
+7,Office Administrator,Senior,Birkirkara,28100,Email Management; Microsoft Word; Organisation,2025-06-03
+8,IT Support Technician,Entry,St Julian's,20500,Customer Service; Networking; Troubleshooting; Windows,2025-01-16
+9,Sales Assistant,Senior,Valletta,24800,Communication; POS Systems; Teamwork,2025-09-07
+10,Office Administrator,Mid,St Julian's,21100,Communication; Excel; Microsoft Word; Organisation,2025-07-23
+11,Office Administrator,Mid,Birkirkara,23400,Communication; Email Management; Excel; Microsoft Word,2025-08-25
+12,Digital Marketing Assistant,Mid,Valletta,22100,Canva; Communication; SEO,2025-05-07
+13,Junior Web Developer,Entry,Valletta,24700,CSS; Communication; Excel; HTML; JavaScript; Python,2025-03-11
+14,Office Administrator,Mid,Valletta,19900,Email Management; Excel; Microsoft Word; Organisation,2025-10-25
+15,IT Support Technician,Entry,Sliema,20600,Communication; Customer Service; Networking; Windows,2025-02-25
+16,Sales Assistant,Mid,Sliema,19200,Communication; Customer Service; POS Systems; Teamwork,2025-07-23
+17,Data Analyst,Entry,Sliema,27500,Excel; Power BI; SQL,2025-09-01
+18,Data Analyst,Senior,Valletta,41100,Excel; Power BI; Python; SQL; Statistics,2025-07-25
+19,Junior Web Developer,Mid,Sliema,27200,CSS; HTML; JavaScript; Python,2025-04-08
+20,IT Support Technician,Senior,Birkirkara,31600,Customer Service; Troubleshooting; Windows,2025-09-01
+21,Digital Marketing Assistant,Mid,Valletta,23300,Canva; Communication; Excel; SEO; Social Media,2025-05-13
+22,Data Analyst,Entry,Remote,26600,Communication; Excel; Power BI; Python; SQL,2025-04-07
+23,Junior Web Developer,Entry,St Julian's,27900,CSS; Git; HTML; JavaScript; Python,2025-04-17
+24,Data Analyst,Entry,Remote,28000,Excel; Power BI; SQL; Statistics,2025-10-25
+25,Data Analyst,Entry,Birkirkara,26200,Communication; Excel; Power BI; Python; Statistics,2025-01-09
+26,Digital Marketing Assistant,Entry,St Julian's,20200,Canva; Communication; Excel; SEO; Social Media,2025-02-09
+27,Sales Assistant,Senior,St Julian's,27000,Communication; Customer Service; Excel; Teamwork,2025-04-04
+28,Digital Marketing Assistant,Mid,Sliema,26200,Canva; Communication; Excel; Social Media,2025-05-09
+29,Data Analyst,Entry,St Julian's,29100,Excel; Power BI; Python; SQL; Statistics,2025-07-06
+30,Digital Marketing Assistant,Entry,Remote,21300,Communication; SEO; Social Media,2025-04-08
+31,Junior Web Developer,Entry,Birkirkara,27700,Git; HTML; JavaScript,2025-06-03
+32,IT Support Technician,Mid,St Julian's,24200,Customer Service; Networking; Troubleshooting; Windows,2025-06-14
+33,Data Analyst,Senior,Valletta,46300,Excel; Power BI; Python; SQL; Statistics,2025-07-03
+34,IT Support Technician,Mid,Valletta,28400,Customer Service; Networking; Troubleshooting,2025-11-05
+35,IT Support Technician,Entry,Birkirkara,22300,Customer Service; Excel; Networking; Windows,2025-02-19
+36,Data Analyst,Mid,Valletta,34700,Excel; Power BI; Python; SQL; Statistics,2025-11-27
+37,Sales Assistant,Mid,Birkirkara,20800,Communication; Customer Service; POS Systems; Teamwork,2025-01-26
+38,Digital Marketing Assistant,Mid,Birkirkara,23100,Canva; Communication; Social Media,2025-11-04
+39,Digital Marketing Assistant,Mid,Birkirkara,25100,Canva; Communication; Excel; Social Media,2025-08-04
+40,Sales Assistant,Entry,Valletta,16600,Communication; Customer Service; POS Systems; Teamwork,2025-10-19
+41,Data Analyst,Senior,Sliema,43500,Excel; Power BI; Python; SQL,2025-02-14
+42,Junior Web Developer,Entry,Birkirkara,24300,CSS; Git; HTML; JavaScript; Python,2025-04-24
+43,Office Administrator,Entry,St Julian's,18100,Email Management; Excel; Microsoft Word; Organisation,2025-08-07
+44,IT Support Technician,Entry,Birkirkara,22300,Customer Service; Troubleshooting; Windows,2025-03-15
+45,Sales Assistant,Senior,Sliema,22400,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-07-04
+46,Junior Web Developer,Mid,Birkirkara,31300,CSS; Excel; Git; Python,2025-07-02
+47,Sales Assistant,Mid,Birkirkara,20900,Communication; Excel; POS Systems; Teamwork,2025-03-05
+48,Junior Web Developer,Mid,Valletta,32900,CSS; Git; HTML; JavaScript; Python,2025-09-04
+49,Sales Assistant,Senior,Valletta,25800,Communication; Excel; POS Systems; Teamwork,2025-09-08
+50,Digital Marketing Assistant,Entry,Sliema,21300,Canva; Communication; Excel; Social Media,2025-09-09
+51,IT Support Technician,Entry,Birkirkara,23300,Communication; Customer Service; Excel; Troubleshooting; Windows,2025-01-17
+52,Office Administrator,Entry,Sliema,17800,Email Management; Excel; Organisation,2025-04-07
+53,Junior Web Developer,Mid,Birkirkara,32300,CSS; Git; HTML; JavaScript,2025-03-28
+54,IT Support Technician,Mid,Valletta,28200,Communication; Customer Service; Troubleshooting; Windows,2025-04-27
+55,Sales Assistant,Mid,Valletta,20900,Communication; Customer Service; POS Systems; Teamwork,2025-10-27
+56,Office Administrator,Entry,Valletta,19200,Email Management; Microsoft Word; Organisation,2025-02-14
+57,IT Support Technician,Entry,Sliema,21200,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-06-10
+58,Office Administrator,Mid,Sliema,22500,Email Management; Excel; Microsoft Word; Organisation,2025-10-22
+59,Office Administrator,Mid,Birkirkara,22700,Excel; Microsoft Word; Organisation,2025-11-09
+60,Digital Marketing Assistant,Entry,Sliema,22000,Canva; Communication; SEO; Social Media,2025-07-09
+61,Sales Assistant,Mid,Birkirkara,19400,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-08-19
+62,IT Support Technician,Mid,Sliema,24400,Customer Service; Excel; Troubleshooting; Windows,2025-08-12
+63,Sales Assistant,Entry,St Julian's,17900,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-07-01
+64,Data Analyst,Entry,Sliema,32200,Power BI; Python; SQL; Statistics,2025-08-20
+65,Data Analyst,Mid,St Julian's,31000,Excel; Power BI; Python; Statistics,2025-05-04
+66,IT Support Technician,Entry,Remote,20400,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-12-09
+67,Sales Assistant,Entry,Sliema,14600,Customer Service; POS Systems; Teamwork,2025-04-06
+68,Office Administrator,Senior,Sliema,27400,Email Management; Excel; Microsoft Word; Organisation,2025-02-08
+69,Office Administrator,Entry,Sliema,16800,Excel; Microsoft Word; Organisation,2025-07-19
+70,Office Administrator,Entry,Remote,17400,Email Management; Excel; Microsoft Word; Organisation,2025-10-25
+71,Sales Assistant,Entry,Sliema,16300,Communication; Customer Service; POS Systems; Teamwork,2025-08-20
+72,Data Analyst,Entry,Valletta,28500,Communication; Excel; Power BI; Statistics,2025-05-08
+73,Sales Assistant,Entry,Valletta,15700,Communication; Customer Service; POS Systems; Teamwork,2025-08-14
+74,Junior Web Developer,Senior,Birkirkara,39200,CSS; Excel; Git; HTML; JavaScript,2025-10-21
+75,IT Support Technician,Mid,Sliema,24300,Communication; Excel; Networking; Troubleshooting; Windows,2025-09-02
+76,Sales Assistant,Senior,Valletta,23400,Communication; Customer Service; POS Systems; Teamwork,2025-09-03
+77,Sales Assistant,Entry,Birkirkara,15100,Communication; Customer Service; Excel; Teamwork,2025-04-20
+78,Junior Web Developer,Mid,Birkirkara,29400,HTML; JavaScript; Python,2025-09-06
+79,Sales Assistant,Mid,Birkirkara,17300,Communication; Customer Service; POS Systems,2025-01-16
+80,Data Analyst,Mid,Sliema,35900,Power BI; Python; SQL,2025-03-21
+81,IT Support Technician,Mid,Valletta,27200,Customer Service; Excel; Networking; Windows,2025-09-24
+82,Sales Assistant,Mid,St Julian's,19100,Communication; Customer Service; POS Systems; Teamwork,2025-04-03
+83,IT Support Technician,Entry,Birkirkara,20800,Customer Service; Networking; Troubleshooting; Windows,2025-07-25
+84,Junior Web Developer,Entry,Remote,28000,CSS; Git; JavaScript,2025-05-16
+85,Sales Assistant,Senior,Remote,27100,Communication; Customer Service; POS Systems; Teamwork,2025-05-12
+86,Data Analyst,Mid,St Julian's,37500,Excel; Power BI; SQL; Statistics,2025-08-03
+87,Sales Assistant,Mid,Birkirkara,19400,Communication; Customer Service; Excel; Teamwork,2025-09-07
+88,Junior Web Developer,Mid,Birkirkara,28800,CSS; Git; HTML; JavaScript,2025-09-19
+89,Data Analyst,Mid,Remote,34300,Excel; Power BI; Python; Statistics,2025-03-27
+90,Sales Assistant,Entry,Valletta,14600,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-03-07
+91,Sales Assistant,Senior,Birkirkara,22200,Customer Service; POS Systems; Teamwork,2025-01-09
+92,Junior Web Developer,Entry,Remote,25500,CSS; Git; HTML,2025-10-24
+93,Digital Marketing Assistant,Mid,Sliema,24700,Canva; Communication; SEO; Social Media,2025-10-25
+94,Office Administrator,Entry,Remote,20800,Email Management; Excel; Microsoft Word,2025-01-19
+95,Sales Assistant,Senior,Sliema,27200,Communication; Customer Service; POS Systems; Teamwork,2025-09-12
+96,Sales Assistant,Mid,Birkirkara,20900,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-06-02
+97,Sales Assistant,Entry,Remote,16200,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-07-19
+98,Data Analyst,Mid,Birkirkara,36900,Excel; Power BI; Python; SQL,2025-02-26
+99,Junior Web Developer,Mid,Birkirkara,31600,CSS; Git; Python,2025-01-01
+100,IT Support Technician,Mid,Birkirkara,27200,Customer Service; Networking; Troubleshooting,2025-03-10
+101,Sales Assistant,Entry,Remote,15900,Communication; Customer Service; Teamwork,2025-02-09
+102,IT Support Technician,Entry,Sliema,23600,Customer Service; Troubleshooting; Windows,2025-08-20
+103,Sales Assistant,Entry,Valletta,16300,Communication; Customer Service; POS Systems; Teamwork,2025-12-27
+104,Sales Assistant,Mid,Birkirkara,17200,Communication; Excel; POS Systems; Teamwork,2025-02-05
+105,Data Analyst,Entry,Sliema,27500,Excel; Python; SQL; Statistics,2025-07-04
+106,Digital Marketing Assistant,Entry,St Julian's,18500,Canva; Communication; Excel; SEO; Social Media,2025-05-13
+107,Data Analyst,Mid,Sliema,35800,Power BI; Python; SQL; Statistics,2025-10-28
+108,Junior Web Developer,Entry,Birkirkara,23100,CSS; Excel; JavaScript; Python,2025-09-20
+109,IT Support Technician,Entry,Sliema,21500,Communication; Customer Service; Excel; Networking; Troubleshooting; Windows,2025-06-01
+110,Data Analyst,Senior,Sliema,45700,Excel; Power BI; Python; SQL; Statistics,2025-07-25
+111,Digital Marketing Assistant,Entry,Valletta,19800,Canva; Communication; SEO,2025-11-26
+112,Data Analyst,Mid,Valletta,30800,Excel; Power BI; SQL; Statistics,2025-10-09
+113,Sales Assistant,Entry,Remote,16000,Communication; Customer Service; POS Systems,2025-05-18
+114,Office Administrator,Mid,St Julian's,22400,Email Management; Excel; Microsoft Word; Organisation,2025-04-13
+115,IT Support Technician,Mid,Birkirkara,28800,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-03-24
+116,Junior Web Developer,Mid,St Julian's,29300,CSS; Excel; JavaScript; Python,2025-05-10
+117,Digital Marketing Assistant,Entry,St Julian's,21800,Canva; Communication; Social Media,2025-05-06
+118,Data Analyst,Mid,Valletta,36400,Excel; Python; SQL; Statistics,2025-02-12
+119,Data Analyst,Mid,Birkirkara,36500,Excel; Power BI; Python; Statistics,2025-02-06
+120,Data Analyst,Entry,Valletta,28100,Power BI; SQL; Statistics,2025-07-04
+121,Office Administrator,Entry,Valletta,20900,Email Management; Excel; Microsoft Word; Organisation,2025-11-25
+122,IT Support Technician,Entry,Birkirkara,22600,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-11-12
+123,Junior Web Developer,Mid,Sliema,32000,CSS; Communication; Excel; HTML; JavaScript; Python,2025-08-16
+124,IT Support Technician,Entry,Birkirkara,20000,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-05-22
+125,Digital Marketing Assistant,Senior,Valletta,34700,Communication; Excel; SEO; Social Media,2025-08-10
+126,Junior Web Developer,Entry,Sliema,25800,CSS; Communication; Excel; HTML; JavaScript; Python,2025-02-12
+127,Data Analyst,Entry,Valletta,26300,Excel; Power BI; Python; Statistics,2025-09-25
+128,IT Support Technician,Senior,St Julian's,32700,Customer Service; Excel; Networking; Troubleshooting,2025-02-22
+129,Sales Assistant,Entry,Valletta,16200,Communication; Customer Service; POS Systems,2025-06-13
+130,IT Support Technician,Senior,Birkirkara,35600,Communication; Customer Service; Excel; Networking; Troubleshooting; Windows,2025-01-16
+131,Data Analyst,Entry,St Julian's,31000,Excel; Power BI; Python; SQL; Statistics,2025-04-16
+132,IT Support Technician,Entry,Sliema,21800,Customer Service; Excel; Networking; Windows,2025-10-10
+133,Sales Assistant,Mid,Sliema,20200,Communication; Excel; POS Systems; Teamwork,2025-10-06
+134,Office Administrator,Entry,Valletta,17100,Communication; Email Management; Excel; Microsoft Word,2025-04-09
+135,Digital Marketing Assistant,Entry,Birkirkara,19200,Communication; SEO; Social Media,2025-12-21
+136,Office Administrator,Mid,Valletta,20800,Communication; Email Management; Excel; Microsoft Word; Organisation,2025-11-28
+137,Digital Marketing Assistant,Entry,St Julian's,19000,Canva; Communication; SEO,2025-01-24
+138,Sales Assistant,Entry,St Julian's,14500,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-09-03
+139,IT Support Technician,Mid,Valletta,28900,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-08-08
+140,Sales Assistant,Mid,Birkirkara,19700,Customer Service; POS Systems; Teamwork,2025-05-24
+141,Sales Assistant,Senior,Valletta,23500,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-04-25
+142,Digital Marketing Assistant,Mid,Valletta,25600,Canva; Communication; Excel; Social Media,2025-06-01
+143,IT Support Technician,Mid,Birkirkara,24900,Networking; Troubleshooting; Windows,2025-07-22
+144,Office Administrator,Senior,St Julian's,27900,Email Management; Excel; Microsoft Word; Organisation,2025-09-11
+145,IT Support Technician,Entry,Valletta,20100,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-09-24
+146,Data Analyst,Entry,Remote,27600,Communication; Excel; Power BI; Python; SQL; Statistics,2025-07-04
+147,Digital Marketing Assistant,Entry,St Julian's,21000,Canva; Communication; SEO; Social Media,2025-04-02
+148,IT Support Technician,Entry,Birkirkara,21400,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-10-08
+149,Digital Marketing Assistant,Entry,Remote,21600,Canva; Communication; SEO; Social Media,2025-10-01
+150,Junior Web Developer,Entry,Birkirkara,24100,CSS; HTML; Python,2025-08-02
+151,Junior Web Developer,Entry,Remote,26400,CSS; Excel; HTML; Python,2025-05-27
+152,Junior Web Developer,Entry,St Julian's,23900,CSS; Communication; Git; HTML,2025-07-04
+153,Data Analyst,Mid,Sliema,31800,Excel; Power BI; SQL,2025-12-18
+154,Office Administrator,Mid,Valletta,21100,Email Management; Excel; Microsoft Word; Organisation,2025-04-24
+155,Office Administrator,Senior,Birkirkara,31200,Email Management; Microsoft Word; Organisation,2025-12-05
+156,Digital Marketing Assistant,Mid,Birkirkara,25900,Communication; SEO; Social Media,2025-03-18
+157,Office Administrator,Entry,Valletta,19000,Email Management; Excel; Microsoft Word,2025-06-18
+158,Data Analyst,Mid,Sliema,32200,Communication; Excel; Power BI; SQL,2025-09-05
+159,Junior Web Developer,Mid,Valletta,33500,Git; HTML; JavaScript,2025-01-25
+160,Data Analyst,Mid,Birkirkara,34900,Excel; Power BI; Statistics,2025-04-16
+161,Digital Marketing Assistant,Senior,Birkirkara,28200,Canva; Communication; Excel; SEO,2025-06-11
+162,Sales Assistant,Entry,Sliema,16900,Communication; Excel; POS Systems; Teamwork,2025-05-16
+163,IT Support Technician,Entry,Sliema,22100,Customer Service; Networking; Windows,2025-08-01
+164,Data Analyst,Entry,Valletta,30600,Excel; Python; Statistics,2025-03-13
+165,Sales Assistant,Senior,Birkirkara,24200,Customer Service; POS Systems; Teamwork,2025-05-27
+166,Data Analyst,Entry,Sliema,31400,Communication; Excel; Power BI; Python; SQL; Statistics,2025-10-12
+167,Office Administrator,Senior,Valletta,31100,Email Management; Excel; Microsoft Word,2025-09-04
+168,Office Administrator,Mid,Remote,22000,Email Management; Microsoft Word; Organisation,2025-04-17
+169,Data Analyst,Mid,Valletta,35200,Communication; Excel; Power BI; Python; SQL; Statistics,2025-03-17
+170,IT Support Technician,Mid,St Julian's,25500,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-09-14
+171,Data Analyst,Senior,Valletta,43500,Excel; Power BI; Python; SQL,2025-06-25
+172,Sales Assistant,Mid,Birkirkara,17800,Customer Service; POS Systems; Teamwork,2025-12-01
+173,Junior Web Developer,Senior,Remote,39600,CSS; Git; JavaScript; Python,2025-01-25
+174,Sales Assistant,Mid,Sliema,17600,Communication; Customer Service; Teamwork,2025-12-02
+175,Junior Web Developer,Entry,Remote,24100,Git; HTML; JavaScript; Python,2025-06-07
+176,Office Administrator,Mid,Sliema,20200,Email Management; Excel; Microsoft Word; Organisation,2025-08-17
+177,IT Support Technician,Mid,Birkirkara,26200,Communication; Customer Service; Excel; Troubleshooting; Windows,2025-11-11
+178,Digital Marketing Assistant,Mid,St Julian's,24200,Canva; Communication; Social Media,2025-06-13
+179,Data Analyst,Entry,St Julian's,26600,Excel; Power BI; Python; SQL; Statistics,2025-02-18
+180,Data Analyst,Entry,Remote,27800,Excel; Power BI; Python; SQL; Statistics,2025-02-24
+181,Digital Marketing Assistant,Senior,Sliema,28600,Canva; Communication; SEO,2025-02-28
+182,IT Support Technician,Entry,Birkirkara,20000,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-07-07
+183,Data Analyst,Entry,Valletta,26400,Excel; Power BI; Python; SQL; Statistics,2025-01-23
+184,Junior Web Developer,Mid,Sliema,29200,CSS; Git; HTML; JavaScript; Python,2025-07-14
+185,Sales Assistant,Senior,St Julian's,27300,Communication; Customer Service; Teamwork,2025-01-17
+186,Office Administrator,Entry,Birkirkara,20600,Email Management; Excel; Microsoft Word; Organisation,2025-03-25
+187,Data Analyst,Mid,St Julian's,34200,Communication; Excel; Power BI; Python; SQL,2025-11-05
+188,Junior Web Developer,Entry,Valletta,25900,CSS; Excel; Git; HTML; JavaScript; Python,2025-04-11
+189,Sales Assistant,Mid,Sliema,17300,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-08-23
+190,Junior Web Developer,Entry,Remote,28500,CSS; Communication; Excel; Git; HTML; JavaScript; Python,2025-10-26
+191,Data Analyst,Mid,Sliema,36100,Excel; Power BI; Python; SQL; Statistics,2025-08-03
+192,Office Administrator,Entry,Valletta,19100,Email Management; Excel; Microsoft Word; Organisation,2025-09-10
+193,IT Support Technician,Mid,Birkirkara,25000,Excel; Networking; Troubleshooting; Windows,2025-07-13
+194,IT Support Technician,Entry,St Julian's,20400,Customer Service; Troubleshooting; Windows,2025-01-21
+195,Sales Assistant,Mid,Valletta,19600,Communication; Customer Service; Teamwork,2025-04-17
+196,Data Analyst,Entry,Sliema,30400,Communication; Excel; Power BI; Python; SQL; Statistics,2025-06-01
+197,IT Support Technician,Mid,Sliema,23900,Communication; Customer Service; Networking; Troubleshooting,2025-10-13
+198,Sales Assistant,Mid,St Julian's,20700,Communication; Customer Service; POS Systems; Teamwork,2025-09-11
+199,IT Support Technician,Mid,St Julian's,27800,Communication; Networking; Troubleshooting; Windows,2025-05-21
+200,Office Administrator,Mid,Remote,22700,Excel; Microsoft Word; Organisation,2025-07-03
+201,Digital Marketing Assistant,Mid,Remote,23300,Canva; Communication; Excel; Social Media,2025-01-02
+202,Digital Marketing Assistant,Senior,Valletta,30200,Canva; Communication; Excel; SEO; Social Media,2025-03-28
+203,Junior Web Developer,Mid,Valletta,28400,Communication; Git; JavaScript; Python,2025-01-16
+204,Sales Assistant,Mid,Birkirkara,18800,Communication; Customer Service; POS Systems; Teamwork,2025-03-12
+205,Data Analyst,Mid,Birkirkara,37500,Power BI; SQL; Statistics,2025-05-01
+206,Sales Assistant,Entry,Valletta,17800,Communication; Customer Service; POS Systems; Teamwork,2025-03-07
+207,Sales Assistant,Senior,Birkirkara,23100,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-10-06
+208,Data Analyst,Entry,Sliema,28900,Excel; Power BI; SQL,2025-06-13
+209,Data Analyst,Mid,Birkirkara,36000,Excel; Power BI; Python,2025-10-11
+210,Data Analyst,Entry,Valletta,27300,Excel; Power BI; Python; SQL,2025-02-13
+211,IT Support Technician,Entry,Birkirkara,19900,Communication; Customer Service; Networking; Troubleshooting,2025-02-16
+212,Office Administrator,Entry,Valletta,19100,Email Management; Excel; Organisation,2025-08-26
+213,Junior Web Developer,Entry,Valletta,26700,CSS; Git; HTML; JavaScript; Python,2025-01-11
+214,Sales Assistant,Mid,Valletta,20000,Communication; Customer Service; POS Systems; Teamwork,2025-08-08
+215,Digital Marketing Assistant,Mid,Valletta,22500,Canva; Communication; SEO; Social Media,2025-06-11
+216,Junior Web Developer,Entry,Valletta,23500,Git; HTML; JavaScript,2025-10-05
+217,Junior Web Developer,Mid,Sliema,33300,CSS; Git; HTML; JavaScript; Python,2025-09-25
+218,Junior Web Developer,Entry,St Julian's,28100,Git; JavaScript; Python,2025-01-20
+219,Junior Web Developer,Mid,Birkirkara,28900,Git; JavaScript; Python,2025-10-11
+220,Office Administrator,Mid,Remote,23700,Email Management; Excel; Microsoft Word,2025-12-21
+221,Sales Assistant,Mid,Birkirkara,19800,Communication; Customer Service; POS Systems; Teamwork,2025-10-15
+222,Sales Assistant,Entry,Sliema,15000,Communication; Customer Service; POS Systems,2025-07-17
+223,IT Support Technician,Mid,Sliema,26400,Customer Service; Networking; Windows,2025-01-13
+224,Junior Web Developer,Mid,St Julian's,29500,CSS; Git; HTML; JavaScript; Python,2025-06-22
+225,Sales Assistant,Entry,St Julian's,17100,Communication; Customer Service; Excel; Teamwork,2025-05-09
+226,Data Analyst,Mid,Valletta,31900,Excel; Power BI; Python; SQL; Statistics,2025-03-22
+227,IT Support Technician,Entry,Valletta,23100,Communication; Customer Service; Excel; Networking; Troubleshooting; Windows,2025-09-25
+228,Sales Assistant,Senior,Sliema,23400,Communication; Customer Service; POS Systems; Teamwork,2025-06-17
+229,IT Support Technician,Mid,Remote,26300,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-09-11
+230,Data Analyst,Mid,Remote,37100,Excel; Power BI; Python; SQL,2025-10-03
+231,Digital Marketing Assistant,Mid,Valletta,23300,Canva; Communication; Excel; SEO,2025-01-03
+232,Office Administrator,Entry,Birkirkara,18100,Excel; Microsoft Word; Organisation,2025-12-06
+233,Sales Assistant,Senior,Remote,22400,Customer Service; Excel; POS Systems; Teamwork,2025-05-28
+234,Data Analyst,Mid,Sliema,38000,Excel; Power BI; Python; SQL; Statistics,2025-09-16
+235,IT Support Technician,Mid,St Julian's,26500,Communication; Customer Service; Networking; Windows,2025-07-06
+236,Office Administrator,Entry,Sliema,19900,Email Management; Excel; Microsoft Word; Organisation,2025-05-10
+237,Office Administrator,Senior,Sliema,27400,Email Management; Microsoft Word; Organisation,2025-12-19
+238,Sales Assistant,Mid,Birkirkara,17500,Communication; Customer Service; POS Systems; Teamwork,2025-12-14
+239,Digital Marketing Assistant,Entry,Sliema,19300,Communication; Excel; SEO; Social Media,2025-04-03
+240,Digital Marketing Assistant,Entry,Birkirkara,18500,Communication; Excel; SEO; Social Media,2025-11-14
+241,IT Support Technician,Mid,Sliema,25600,Excel; Networking; Troubleshooting; Windows,2025-12-16
+242,Data Analyst,Entry,Sliema,28300,Communication; Excel; Power BI; Python; SQL; Statistics,2025-12-23
+243,Data Analyst,Mid,St Julian's,36700,Communication; Excel; Python; SQL; Statistics,2025-04-27
+244,Data Analyst,Entry,Birkirkara,28400,Excel; Python; SQL; Statistics,2025-02-17
+245,Sales Assistant,Mid,Sliema,18700,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-11-15
+246,Data Analyst,Entry,Sliema,30000,Excel; Power BI; Python; SQL,2025-07-05
+247,Office Administrator,Mid,Remote,21900,Email Management; Excel; Organisation,2025-09-08
+248,Junior Web Developer,Entry,Birkirkara,25500,CSS; Git; HTML; JavaScript,2025-08-26
+249,Junior Web Developer,Mid,Sliema,30700,CSS; Communication; Excel; HTML; Python,2025-12-14
+250,Office Administrator,Mid,Birkirkara,20900,Communication; Excel; Microsoft Word; Organisation,2025-11-12
+251,Junior Web Developer,Entry,Sliema,25600,CSS; Git; Python,2025-12-24
+252,Office Administrator,Entry,Sliema,20300,Communication; Email Management; Excel; Microsoft Word; Organisation,2025-08-20
+253,Junior Web Developer,Entry,Birkirkara,23900,CSS; Git; JavaScript,2025-02-06
+254,Data Analyst,Entry,St Julian's,30500,Power BI; Python; Statistics,2025-03-19
+255,Digital Marketing Assistant,Entry,Valletta,21900,Communication; SEO; Social Media,2025-12-28
+256,Data Analyst,Mid,Remote,37600,Excel; Power BI; SQL,2025-09-17
+257,IT Support Technician,Entry,Remote,22400,Customer Service; Networking; Troubleshooting; Windows,2025-01-07
+258,Data Analyst,Mid,Birkirkara,31400,Excel; Power BI; Python; SQL,2025-03-07
+259,Office Administrator,Mid,Birkirkara,21400,Email Management; Excel; Organisation,2025-05-07
+260,IT Support Technician,Senior,Sliema,31000,Customer Service; Troubleshooting; Windows,2025-08-03
+261,IT Support Technician,Entry,St Julian's,20600,Customer Service; Networking; Windows,2025-12-15
+262,Sales Assistant,Entry,Birkirkara,17700,Communication; Customer Service; Excel; Teamwork,2025-10-24
+263,Data Analyst,Mid,Sliema,30800,Excel; Power BI; Python,2025-07-13
+264,Sales Assistant,Mid,Birkirkara,18200,Communication; POS Systems; Teamwork,2025-05-01
+265,Office Administrator,Entry,St Julian's,17300,Communication; Email Management; Excel; Microsoft Word; Organisation,2025-10-07
+266,Junior Web Developer,Mid,Birkirkara,30900,Communication; Git; HTML; JavaScript; Python,2025-12-19
+267,IT Support Technician,Entry,Valletta,21600,Customer Service; Excel; Networking; Windows,2025-06-13
+268,Sales Assistant,Mid,Remote,17200,Customer Service; POS Systems; Teamwork,2025-01-14
+269,Data Analyst,Entry,Remote,30500,Excel; Power BI; Python; SQL; Statistics,2025-07-14
+270,Office Administrator,Mid,Valletta,24100,Email Management; Excel; Organisation,2025-05-28
+271,Data Analyst,Mid,Valletta,37300,Communication; Excel; Power BI; Python; SQL; Statistics,2025-08-19
+272,Digital Marketing Assistant,Mid,Valletta,23400,Canva; Communication; SEO; Social Media,2025-03-08
+273,Sales Assistant,Mid,St Julian's,20300,Communication; POS Systems; Teamwork,2025-09-04
+274,Data Analyst,Senior,Valletta,44500,Excel; Power BI; SQL,2025-01-18
+275,Data Analyst,Mid,Sliema,37800,Communication; Excel; Power BI; Python,2025-08-03
+276,Data Analyst,Entry,Birkirkara,26500,Excel; Power BI; Statistics,2025-05-12
+277,Digital Marketing Assistant,Entry,Birkirkara,20800,Canva; Communication; Excel; SEO; Social Media,2025-09-28
+278,IT Support Technician,Mid,Remote,25300,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-04-20
+279,Sales Assistant,Mid,St Julian's,19200,Communication; Customer Service; POS Systems; Teamwork,2025-12-28
+280,IT Support Technician,Senior,Birkirkara,35000,Communication; Networking; Troubleshooting; Windows,2025-02-26
+281,Data Analyst,Entry,Sliema,30100,Excel; Power BI; Python; SQL; Statistics,2025-09-25
+282,Digital Marketing Assistant,Mid,Birkirkara,23200,Canva; Communication; Excel; Social Media,2025-05-20
+283,IT Support Technician,Mid,Sliema,29000,Customer Service; Networking; Troubleshooting,2025-11-03
+284,Data Analyst,Senior,Sliema,41200,Excel; Power BI; Python; SQL; Statistics,2025-01-16
+285,IT Support Technician,Mid,Sliema,26300,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-05-19
+286,IT Support Technician,Entry,Remote,21900,Customer Service; Troubleshooting; Windows,2025-11-05
+287,Data Analyst,Mid,Sliema,35500,Excel; Power BI; Python; Statistics,2025-11-26
+288,Junior Web Developer,Mid,Remote,30900,CSS; Git; HTML; Python,2025-10-15
+289,Digital Marketing Assistant,Mid,Remote,26600,Canva; SEO; Social Media,2025-09-01
+290,Office Administrator,Entry,Remote,20700,Communication; Email Management; Microsoft Word; Organisation,2025-09-17
+291,Junior Web Developer,Mid,Birkirkara,27400,Git; JavaScript; Python,2025-09-02
+292,Sales Assistant,Entry,Birkirkara,16600,Communication; Customer Service; POS Systems; Teamwork,2025-11-22
+293,Data Analyst,Entry,Sliema,30200,Power BI; Python; Statistics,2025-09-05
+294,IT Support Technician,Mid,St Julian's,24800,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-10-14
+295,Data Analyst,Senior,Sliema,46400,Excel; Power BI; Python; Statistics,2025-06-24
+296,Sales Assistant,Senior,Sliema,27200,Communication; Excel; POS Systems; Teamwork,2025-05-27
+297,IT Support Technician,Entry,Birkirkara,20200,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-09-11
+298,Data Analyst,Entry,Birkirkara,29400,Power BI; Python; SQL,2025-09-19
+299,Digital Marketing Assistant,Mid,Birkirkara,26200,Canva; Communication; SEO,2025-05-13
+300,IT Support Technician,Senior,Remote,31200,Communication; Customer Service; Excel; Networking; Troubleshooting; Windows,2025-12-08
+301,Sales Assistant,Mid,Valletta,20800,Communication; Excel; POS Systems; Teamwork,2025-04-02
+302,Digital Marketing Assistant,Senior,Sliema,33200,Canva; Communication; SEO; Social Media,2025-05-04
+303,IT Support Technician,Mid,St Julian's,25700,Customer Service; Networking; Troubleshooting; Windows,2025-08-25
+304,Junior Web Developer,Mid,Valletta,32700,CSS; Git; HTML; JavaScript; Python,2025-09-05
+305,Data Analyst,Mid,Sliema,36800,Power BI; Python; SQL,2025-07-21
+306,Sales Assistant,Entry,Sliema,16300,Communication; Customer Service; POS Systems; Teamwork,2025-12-28
+307,Data Analyst,Mid,Birkirkara,35600,Excel; Python; SQL; Statistics,2025-11-25
+308,IT Support Technician,Entry,Birkirkara,23200,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-10-18
+309,Junior Web Developer,Entry,Valletta,25800,CSS; Git; HTML; JavaScript; Python,2025-06-20
+310,Data Analyst,Senior,Birkirkara,42200,Excel; Power BI; SQL; Statistics,2025-07-13
+311,Junior Web Developer,Entry,St Julian's,23800,CSS; Git; JavaScript; Python,2025-05-11
+312,Sales Assistant,Entry,Valletta,15600,Communication; Customer Service; POS Systems; Teamwork,2025-09-26
+313,IT Support Technician,Mid,Birkirkara,28200,Customer Service; Networking; Troubleshooting; Windows,2025-07-11
+314,Junior Web Developer,Entry,Sliema,23200,Excel; Git; HTML; JavaScript,2025-11-14
+315,Data Analyst,Mid,Remote,33800,Excel; SQL; Statistics,2025-12-22
+316,IT Support Technician,Entry,Birkirkara,24600,Communication; Customer Service; Excel; Networking; Troubleshooting; Windows,2025-09-27
+317,Digital Marketing Assistant,Entry,Remote,21500,Canva; Communication; SEO; Social Media,2025-03-07
+318,Office Administrator,Entry,St Julian's,19700,Email Management; Excel; Microsoft Word,2025-03-21
+319,Office Administrator,Mid,St Julian's,20900,Communication; Email Management; Excel; Microsoft Word,2025-08-11
+320,Sales Assistant,Mid,Valletta,18600,Communication; Customer Service; POS Systems; Teamwork,2025-09-06
+321,Sales Assistant,Mid,Birkirkara,21000,Communication; POS Systems; Teamwork,2025-11-14
+322,Sales Assistant,Mid,Birkirkara,17400,Communication; Customer Service; POS Systems; Teamwork,2025-04-05
+323,Digital Marketing Assistant,Entry,Sliema,19200,Canva; Communication; SEO; Social Media,2025-11-21
+324,Junior Web Developer,Mid,St Julian's,31500,CSS; Excel; Git; HTML,2025-08-12
+325,Junior Web Developer,Mid,Valletta,28200,CSS; Git; HTML; JavaScript; Python,2025-04-11
+326,Junior Web Developer,Entry,St Julian's,27700,CSS; Git; HTML; JavaScript; Python,2025-11-24
+327,Data Analyst,Entry,Remote,28700,Power BI; SQL; Statistics,2025-05-09
+328,Sales Assistant,Mid,Birkirkara,18600,Communication; Customer Service; POS Systems; Teamwork,2025-10-20
+329,Data Analyst,Mid,Sliema,37700,Communication; Excel; Power BI; Python; SQL; Statistics,2025-05-28
+330,IT Support Technician,Mid,St Julian's,27400,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-02-09
+331,Office Administrator,Mid,St Julian's,22600,Communication; Email Management; Excel; Microsoft Word,2025-07-23
+332,Sales Assistant,Mid,Remote,17500,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-11-22
+333,IT Support Technician,Mid,Sliema,23600,Customer Service; Troubleshooting; Windows,2025-04-06
+334,Data Analyst,Entry,Valletta,30400,Excel; Power BI; Statistics,2025-07-13
+335,Data Analyst,Entry,Valletta,27800,Communication; Power BI; Python; Statistics,2025-02-10
+336,Data Analyst,Mid,St Julian's,32600,Excel; Power BI; Python; SQL; Statistics,2025-09-21
+337,Data Analyst,Entry,St Julian's,27200,Power BI; Python; SQL; Statistics,2025-01-15
+338,Office Administrator,Mid,Birkirkara,21900,Email Management; Excel; Microsoft Word; Organisation,2025-01-23
+339,Data Analyst,Entry,St Julian's,28300,Excel; Power BI; SQL; Statistics,2025-12-03
+340,Junior Web Developer,Mid,Sliema,33000,CSS; Communication; HTML; JavaScript,2025-10-16
+341,Data Analyst,Mid,St Julian's,33400,Communication; Excel; Power BI; Python; SQL; Statistics,2025-10-20
+342,Sales Assistant,Mid,Sliema,17500,Communication; Customer Service; POS Systems; Teamwork,2025-11-22
+343,Junior Web Developer,Entry,Valletta,25400,CSS; Excel; Git; HTML; JavaScript; Python,2025-12-20
+344,Sales Assistant,Entry,Sliema,17500,Customer Service; POS Systems; Teamwork,2025-10-18
+345,Office Administrator,Entry,Remote,20700,Excel; Microsoft Word; Organisation,2025-06-05
+346,Digital Marketing Assistant,Mid,Birkirkara,25100,Canva; Communication; SEO; Social Media,2025-05-13
+347,IT Support Technician,Mid,Valletta,28700,Customer Service; Excel; Troubleshooting; Windows,2025-03-06
+348,Data Analyst,Senior,St Julian's,42300,Excel; Power BI; Python; SQL,2025-05-05
+349,Data Analyst,Entry,Birkirkara,31300,Excel; Power BI; Python; SQL; Statistics,2025-06-16
+350,Office Administrator,Entry,Birkirkara,17900,Excel; Microsoft Word; Organisation,2025-03-07
+351,Office Administrator,Entry,Sliema,17000,Email Management; Excel; Microsoft Word; Organisation,2025-11-27
+352,IT Support Technician,Entry,Remote,21700,Communication; Customer Service; Excel; Networking; Troubleshooting,2025-06-01
+353,IT Support Technician,Senior,St Julian's,34900,Customer Service; Excel; Troubleshooting; Windows,2025-02-27
+354,Junior Web Developer,Mid,Birkirkara,32200,CSS; Communication; Git; HTML; JavaScript,2025-10-05
+355,Data Analyst,Entry,Remote,29000,Excel; Power BI; SQL,2025-11-03
+356,Office Administrator,Mid,Sliema,22000,Communication; Email Management; Excel; Microsoft Word; Organisation,2025-10-07
+357,Office Administrator,Entry,Remote,19800,Email Management; Excel; Microsoft Word; Organisation,2025-12-17
+358,Digital Marketing Assistant,Entry,Birkirkara,19500,Canva; Communication; SEO; Social Media,2025-06-25
+359,IT Support Technician,Senior,St Julian's,36200,Customer Service; Networking; Troubleshooting; Windows,2025-08-09
+360,IT Support Technician,Entry,Birkirkara,22500,Networking; Troubleshooting; Windows,2025-07-15
+361,Data Analyst,Entry,St Julian's,31800,Excel; Power BI; Python; SQL; Statistics,2025-11-28
+362,Sales Assistant,Senior,Valletta,26000,Communication; Customer Service; Excel; POS Systems,2025-08-20
+363,Sales Assistant,Mid,Sliema,19500,Communication; Customer Service; Excel; POS Systems,2025-06-25
+364,Sales Assistant,Mid,Birkirkara,20800,Communication; POS Systems; Teamwork,2025-02-04
+365,IT Support Technician,Senior,Birkirkara,35400,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-12-06
+366,Data Analyst,Entry,Sliema,31900,Excel; Power BI; Python,2025-01-03
+367,Junior Web Developer,Entry,St Julian's,27700,Git; JavaScript; Python,2025-12-02
+368,Data Analyst,Entry,Sliema,31000,Python; SQL; Statistics,2025-10-09
+369,Sales Assistant,Mid,St Julian's,20000,Communication; Customer Service; POS Systems; Teamwork,2025-08-20
+370,IT Support Technician,Entry,Valletta,24600,Customer Service; Networking; Troubleshooting; Windows,2025-11-20
+371,Data Analyst,Senior,Valletta,48300,Excel; Python; SQL; Statistics,2025-09-20
+372,Junior Web Developer,Senior,Valletta,43500,CSS; HTML; JavaScript; Python,2025-10-20
+373,Office Administrator,Entry,Remote,17000,Email Management; Excel; Microsoft Word; Organisation,2025-10-19
+374,Data Analyst,Mid,Birkirkara,34100,Excel; Power BI; Python; Statistics,2025-12-08
+375,Digital Marketing Assistant,Mid,Valletta,26600,Canva; Communication; SEO; Social Media,2025-04-01
+376,Data Analyst,Mid,Birkirkara,36700,Communication; Excel; Power BI; SQL; Statistics,2025-04-13
+377,Sales Assistant,Entry,Birkirkara,14700,Customer Service; Excel; POS Systems; Teamwork,2025-10-23
+378,Office Administrator,Mid,Birkirkara,19900,Communication; Email Management; Microsoft Word; Organisation,2025-07-27
+379,Junior Web Developer,Entry,Birkirkara,28000,CSS; Communication; HTML; JavaScript; Python,2025-07-15
+380,Data Analyst,Senior,Valletta,48600,Excel; SQL; Statistics,2025-10-18
+381,Office Administrator,Mid,Valletta,21300,Email Management; Excel; Microsoft Word; Organisation,2025-04-27
+382,Sales Assistant,Entry,Remote,15400,Communication; Customer Service; Teamwork,2025-01-23
+383,IT Support Technician,Entry,Birkirkara,23500,Customer Service; Troubleshooting; Windows,2025-04-14
+384,Junior Web Developer,Mid,Remote,30400,CSS; HTML; Python,2025-12-01
+385,Junior Web Developer,Mid,Sliema,27500,CSS; Excel; Git; HTML; JavaScript; Python,2025-06-19
+386,Junior Web Developer,Entry,Valletta,28500,CSS; Communication; Git; HTML; JavaScript; Python,2025-04-16
+387,IT Support Technician,Senior,Birkirkara,33900,Communication; Networking; Troubleshooting; Windows,2025-09-09
+388,Sales Assistant,Entry,Sliema,14700,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-10-10
+389,IT Support Technician,Entry,Sliema,24600,Communication; Excel; Networking; Troubleshooting; Windows,2025-12-05
+390,Digital Marketing Assistant,Mid,St Julian's,25100,Communication; SEO; Social Media,2025-12-01
+391,Data Analyst,Entry,Remote,28200,Communication; Excel; Power BI; Python; SQL; Statistics,2025-12-04
+392,Sales Assistant,Entry,Birkirkara,15900,Communication; Customer Service; Teamwork,2025-01-12
+393,Junior Web Developer,Mid,St Julian's,28400,CSS; Git; HTML; JavaScript; Python,2025-11-01
+394,Junior Web Developer,Entry,Sliema,28200,CSS; Excel; Git; HTML; JavaScript; Python,2025-09-07
+395,Data Analyst,Mid,Birkirkara,33500,Python; SQL; Statistics,2025-02-26
+396,Office Administrator,Mid,St Julian's,21500,Excel; Microsoft Word; Organisation,2025-07-15
+397,Digital Marketing Assistant,Mid,Valletta,23600,Canva; Communication; SEO; Social Media,2025-05-19
+398,Sales Assistant,Entry,St Julian's,15600,Communication; Customer Service; POS Systems; Teamwork,2025-12-08
+399,IT Support Technician,Entry,Remote,20500,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-02-03
+400,Sales Assistant,Mid,Sliema,21000,Communication; Customer Service; POS Systems,2025-06-09
+401,Junior Web Developer,Mid,Birkirkara,31500,HTML; JavaScript; Python,2025-10-14
+402,Data Analyst,Entry,Valletta,27200,Excel; Python; Statistics,2025-04-05
+403,Junior Web Developer,Entry,Remote,28200,CSS; Communication; Git; HTML; Python,2025-01-26
+404,Junior Web Developer,Entry,Valletta,26900,Git; HTML; JavaScript,2025-08-25
+405,Junior Web Developer,Mid,St Julian's,33500,CSS; Git; HTML; JavaScript; Python,2025-11-11
+406,Digital Marketing Assistant,Entry,St Julian's,21600,Canva; Communication; SEO; Social Media,2025-07-26
+407,Data Analyst,Entry,Birkirkara,30400,Excel; Python; SQL,2025-06-27
+408,Digital Marketing Assistant,Senior,Valletta,32000,Canva; Communication; SEO; Social Media,2025-08-06
+409,Data Analyst,Mid,Valletta,37900,Excel; Power BI; SQL,2025-07-04
+410,Digital Marketing Assistant,Senior,Valletta,33600,Canva; Communication; Excel; SEO; Social Media,2025-06-10
+411,Data Analyst,Entry,Remote,31700,Excel; Power BI; Statistics,2025-01-18
+412,Junior Web Developer,Entry,Birkirkara,26000,CSS; Communication; Excel; Git; HTML; JavaScript; Python,2025-09-09
+413,Sales Assistant,Senior,Valletta,24900,Communication; POS Systems; Teamwork,2025-05-28
+414,Junior Web Developer,Mid,Birkirkara,32300,CSS; Communication; Git; HTML; JavaScript; Python,2025-09-14
+415,Office Administrator,Entry,Birkirkara,18100,Email Management; Microsoft Word; Organisation,2025-08-01
+416,Data Analyst,Entry,Valletta,31900,Excel; Python; Statistics,2025-11-17
+417,Junior Web Developer,Mid,Birkirkara,27400,Git; HTML; Python,2025-08-22
+418,Office Administrator,Mid,St Julian's,23600,Communication; Excel; Microsoft Word; Organisation,2025-04-25
+419,Sales Assistant,Mid,Birkirkara,18500,Communication; Customer Service; Excel; Teamwork,2025-07-06
+420,Digital Marketing Assistant,Mid,Valletta,26700,Canva; Communication; SEO,2025-11-22
+421,Data Analyst,Entry,Birkirkara,30400,Excel; SQL; Statistics,2025-09-20
+422,IT Support Technician,Mid,Valletta,24600,Customer Service; Networking; Troubleshooting,2025-03-08
+423,Sales Assistant,Mid,Sliema,19000,Communication; Customer Service; POS Systems,2025-07-20
+424,IT Support Technician,Entry,Valletta,21800,Communication; Customer Service; Excel; Networking; Windows,2025-09-08
+425,Office Administrator,Mid,Valletta,21000,Email Management; Excel; Microsoft Word,2025-04-11
+426,Sales Assistant,Entry,Sliema,15100,Communication; Customer Service; POS Systems; Teamwork,2025-01-21
+427,Data Analyst,Mid,Birkirkara,37000,Excel; Power BI; Python; SQL; Statistics,2025-06-13
+428,Data Analyst,Entry,Sliema,31300,Communication; Excel; Python; Statistics,2025-12-16
+429,Office Administrator,Mid,Birkirkara,22100,Email Management; Excel; Organisation,2025-04-01
+430,IT Support Technician,Entry,Birkirkara,23000,Customer Service; Networking; Troubleshooting; Windows,2025-07-06
+431,Sales Assistant,Mid,Birkirkara,18600,Communication; Excel; POS Systems; Teamwork,2025-12-09
+432,Office Administrator,Senior,Valletta,29800,Email Management; Microsoft Word; Organisation,2025-07-24
+433,Sales Assistant,Mid,Valletta,19500,Communication; Excel; POS Systems; Teamwork,2025-04-19
+434,Sales Assistant,Entry,Remote,15100,Communication; Customer Service; POS Systems; Teamwork,2025-11-01
+435,Data Analyst,Mid,Valletta,36200,Excel; Power BI; Python; SQL; Statistics,2025-10-13
+436,IT Support Technician,Senior,St Julian's,32100,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-03-05
+437,Sales Assistant,Entry,Birkirkara,16700,Communication; Customer Service; POS Systems; Teamwork,2025-11-22
+438,IT Support Technician,Senior,St Julian's,35400,Communication; Customer Service; Excel; Networking; Troubleshooting; Windows,2025-11-11
+439,Data Analyst,Mid,Sliema,36300,Communication; Excel; Power BI; SQL,2025-07-09
+440,Digital Marketing Assistant,Mid,Valletta,23600,Canva; Communication; Excel; SEO; Social Media,2025-11-25
+441,Sales Assistant,Entry,Valletta,17400,Communication; Customer Service; POS Systems; Teamwork,2025-06-14
+442,Junior Web Developer,Entry,Birkirkara,24100,Communication; Excel; HTML; JavaScript; Python,2025-10-24
+443,Sales Assistant,Mid,Birkirkara,19800,Communication; Customer Service; POS Systems; Teamwork,2025-12-13
+444,Sales Assistant,Entry,Birkirkara,15700,Communication; Customer Service; POS Systems,2025-03-15
+445,Sales Assistant,Mid,Sliema,20900,Customer Service; POS Systems; Teamwork,2025-09-27
+446,IT Support Technician,Senior,St Julian's,36000,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-05-24
+447,Sales Assistant,Entry,St Julian's,16600,Communication; Customer Service; POS Systems; Teamwork,2025-05-09
+448,IT Support Technician,Mid,Sliema,27100,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-03-08
+449,Data Analyst,Mid,Sliema,36700,Communication; Excel; Power BI; SQL; Statistics,2025-09-19
+450,Office Administrator,Mid,Birkirkara,21900,Email Management; Excel; Microsoft Word; Organisation,2025-03-04
+451,Office Administrator,Entry,St Julian's,19400,Email Management; Microsoft Word; Organisation,2025-06-11
+452,IT Support Technician,Mid,Valletta,28200,Excel; Networking; Troubleshooting; Windows,2025-02-05
+453,Junior Web Developer,Entry,Birkirkara,23700,Excel; Git; HTML; Python,2025-12-28
+454,IT Support Technician,Mid,Birkirkara,26000,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-07-26
+455,Data Analyst,Mid,Valletta,33500,Communication; Excel; Power BI; Python; SQL; Statistics,2025-02-08
+456,Digital Marketing Assistant,Senior,Birkirkara,33100,Canva; Communication; Excel; SEO; Social Media,2025-04-07
+457,Sales Assistant,Entry,Sliema,16100,Communication; Customer Service; POS Systems; Teamwork,2025-09-24
+458,Junior Web Developer,Mid,Birkirkara,33300,CSS; Git; HTML; JavaScript; Python,2025-11-03
+459,Junior Web Developer,Entry,Birkirkara,27600,CSS; Excel; Git; HTML; JavaScript,2025-04-18
+460,Office Administrator,Entry,St Julian's,18200,Email Management; Excel; Microsoft Word; Organisation,2025-03-07
+461,Data Analyst,Senior,St Julian's,41800,Excel; Power BI; Python; SQL; Statistics,2025-04-01
+462,Data Analyst,Senior,Valletta,47300,Communication; Excel; Power BI; SQL; Statistics,2025-01-15
+463,Office Administrator,Senior,Valletta,26000,Email Management; Microsoft Word; Organisation,2025-06-07
+464,Data Analyst,Entry,St Julian's,31800,Communication; Excel; Python; SQL; Statistics,2025-01-05
+465,IT Support Technician,Entry,Valletta,23700,Communication; Customer Service; Networking; Troubleshooting; Windows,2025-06-02
+466,Sales Assistant,Mid,St Julian's,19100,Communication; Customer Service; POS Systems; Teamwork,2025-07-04
+467,Junior Web Developer,Senior,St Julian's,38800,CSS; Communication; Git; HTML; JavaScript; Python,2025-08-21
+468,Data Analyst,Mid,St Julian's,33400,Excel; Power BI; Python; SQL; Statistics,2025-05-23
+469,Sales Assistant,Mid,Birkirkara,17400,Customer Service; POS Systems; Teamwork,2025-03-03
+470,Data Analyst,Senior,St Julian's,45100,Excel; Power BI; Python,2025-12-20
+471,Data Analyst,Mid,Birkirkara,32200,Communication; Excel; Power BI; SQL,2025-02-19
+472,Digital Marketing Assistant,Entry,Valletta,20500,Canva; Communication; SEO; Social Media,2025-05-08
+473,Sales Assistant,Entry,Sliema,15100,Communication; Customer Service; POS Systems; Teamwork,2025-11-26
+474,Sales Assistant,Entry,St Julian's,17600,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-05-17
+475,Office Administrator,Senior,Valletta,29600,Communication; Email Management; Excel; Microsoft Word; Organisation,2025-09-22
+476,Sales Assistant,Entry,Sliema,16000,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-03-20
+477,Junior Web Developer,Mid,Valletta,28000,CSS; HTML; JavaScript; Python,2025-03-01
+478,Sales Assistant,Mid,Remote,19400,Communication; Customer Service; POS Systems; Teamwork,2025-03-19
+479,Sales Assistant,Entry,Sliema,16800,Communication; Customer Service; Excel; POS Systems,2025-04-14
+480,Sales Assistant,Entry,Valletta,15800,Customer Service; POS Systems; Teamwork,2025-05-20
+481,IT Support Technician,Senior,Sliema,30700,Customer Service; Excel; Networking; Troubleshooting; Windows,2025-04-23
+482,Office Administrator,Mid,Valletta,21600,Email Management; Excel; Organisation,2025-11-04
+483,Junior Web Developer,Entry,Birkirkara,27200,CSS; Git; HTML; JavaScript; Python,2025-06-09
+484,IT Support Technician,Mid,Valletta,23600,Customer Service; Networking; Troubleshooting,2025-10-17
+485,Digital Marketing Assistant,Mid,Sliema,26600,Canva; Communication; SEO; Social Media,2025-05-28
+486,Sales Assistant,Entry,Remote,15000,Communication; Customer Service; Excel; POS Systems; Teamwork,2025-03-06
+487,Data Analyst,Mid,St Julian's,34500,Excel; Power BI; Python,2025-02-10
+488,Junior Web Developer,Mid,Sliema,30900,CSS; Excel; Git; HTML; JavaScript; Python,2025-10-23
+489,IT Support Technician,Entry,Sliema,19900,Excel; Networking; Troubleshooting; Windows,2025-03-23
+490,Data Analyst,Mid,Birkirkara,32000,Excel; Python; SQL; Statistics,2025-06-21
+491,Data Analyst,Entry,Sliema,28200,Python; SQL; Statistics,2025-07-27
+492,Office Administrator,Entry,Valletta,18700,Excel; Microsoft Word; Organisation,2025-04-28
+493,Sales Assistant,Senior,Valletta,22600,Communication; Customer Service; Excel; Teamwork,2025-02-21
+494,Digital Marketing Assistant,Senior,Remote,28800,Canva; Communication; Excel; SEO; Social Media,2025-04-05
+495,Junior Web Developer,Mid,Remote,30300,CSS; Communication; JavaScript; Python,2025-06-06
+496,IT Support Technician,Mid,Birkirkara,23900,Customer Service; Networking; Windows,2025-11-24
+497,Sales Assistant,Entry,Birkirkara,14800,Communication; Customer Service; Teamwork,2025-10-15
+498,Digital Marketing Assistant,Mid,Valletta,24400,Canva; Communication; Social Media,2025-12-10
+499,Sales Assistant,Mid,Sliema,20500,Communication; Customer Service; POS Systems; Teamwork,2025-03-20
+500,Office Administrator,Mid,Birkirkara,24100,Email Management; Excel; Microsoft Word; Organisation,2025-06-08
