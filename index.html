@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job Market Skills Analysis — Ash</title>
+<meta name="description" content="Which skills do employers ask for, and what do roles pay? 500 synthetic job postings in Malta, analysed by skill, role and level." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <p class="eyebrow">Data Analyst Portfolio · Job Market</p>
+  <h1>Job Market Skills Analysis</h1>
+  <p class="sub">Which skills do employers ask for, and what do roles pay? 500 synthetic job postings in Malta, analysed by skill, role and level.</p>
+  <span class="badge">Synthetic sample data</span>
+</header>
+<main>
+  <div class="kpis"><div class="kpi"><div class="label">Postings analysed</div><div class="value">500</div><div class="note">synthetic sample</div></div>
+<div class="kpi"><div class="label">Top skill</div><div class="value">Excel</div><div class="note">267 postings</div></div>
+<div class="kpi"><div class="label">Excel demand</div><div class="value">53%</div><div class="note">of all postings</div></div>
+<div class="kpi"><div class="label">Top-paid role</div><div class="value">Data Analyst</div><div class="note">€33,879.00/year avg</div></div></div>
+  <div class="grid"><section class="panel"><h2>Most in-demand skills (postings)</h2><canvas id="skills"></canvas></section>
+<section class="panel"><h2>Average salary by role (€/year)</h2><canvas id="salary"></canvas></section>
+<section class="panel"><h2>Roles in the sample</h2><table><thead><tr><th class="">Role</th><th class="num">Postings</th><th class="num">Avg salary</th></tr></thead><tbody><tr><td class="">Data Analyst</td><td class="num">112</td><td class="num">€33,879.00</td></tr><tr><td class="">Junior Web Developer</td><td class="num">76</td><td class="num">€28,838.00</td></tr><tr><td class="">IT Support Technician</td><td class="num">85</td><td class="num">€25,553.00</td></tr><tr><td class="">Digital Marketing Assistant</td><td class="num">54</td><td class="num">€24,093.00</td></tr><tr><td class="">Office Administrator</td><td class="num">66</td><td class="num">€21,568.00</td></tr><tr><td class="">Sales Assistant</td><td class="num">107</td><td class="num">€18,925.00</td></tr></tbody></table></section>
+    <section class="panel"><h2>Key insights</h2><ul class="insights"><li>Across <strong>500 synthetic postings</strong>, the most requested skill is <strong>Excel</strong> (267 postings, 53%).</li>
+<li><strong>Excel</strong> appears in 53% of postings — the single most transferable skill across roles.</li>
+<li>Highest average salary: <strong>Data Analyst</strong> at €33,879.00/year; lowest: Sales Assistant at €18,925.00/year.</li>
+<li>Senior roles average €33,350.00/year vs €22,623.00 for entry level.</li></ul></section>
+  </div>
+</main>
+<footer>Built by MD Ashraful Islam Anik · Data is synthetic/sample data generated for portfolio purposes · Analysis: <code>analysis/analyze.py</code></footer>
+<script src="script.js"></script>
+</body>
+</html>
